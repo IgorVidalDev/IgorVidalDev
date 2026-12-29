@@ -1,5 +1,8 @@
 
 <div align="center">
+  <img src="./Cavaleiro Diante do Castelo Luminoso.gif" width="100%" alt="Dark Fantasy Banner">
+</div>
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=30&pause=1800&color=C6A96B&center=true&vCenter=true&width=750&lines=IGOR+VIDAL;Software+Developer;Java+%7C+C%2B%2B+%7C+Technology" />
 
